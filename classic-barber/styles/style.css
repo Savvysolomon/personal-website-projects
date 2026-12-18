@@ -578,7 +578,7 @@ body {
 }
 
 .footer-nav a:hover {
-  opacity: 0.65;
+  opacity: 0.90;
   color: var(--accent-red);
   font-weight: 800;
 }
